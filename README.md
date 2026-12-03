@@ -2,6 +2,11 @@
 
 Beveled gray controls, sunken fields and navy selections for the Gaya Studio, with the Windows Classic color theme.
 
+## Screenshots
+
+![Studio with the Windows 95/98 look: scene tree, scene view and asset browser](Brick~/Presentation/screenshot-1.png)
+![Selected node in the inspector with beveled gray controls and a navy selection](Brick~/Presentation/screenshot-2.png)
+
 Licensed under MIT. See `package.json` for version and engine compatibility.
 
 ## Install

@@ -11,6 +11,13 @@
   },
   "categories": ["gaya:look", "gaya:theme"],
   "keywords": ["look", "retro", "windows", "classic"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Windows 95/98 look: Beveled gray controls and Classic colors" },
+      { "path": "screenshot-1.png", "caption": "Studio with the Windows 95/98 look: scene tree, scene view and asset browser" },
+      { "path": "screenshot-2.png", "caption": "Selected node in the inspector with beveled gray controls and a navy selection" }
+    ]
+  },
   "roles": {
     "tests": "Brick~/Tests"
   },
